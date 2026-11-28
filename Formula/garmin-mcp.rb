@@ -2,28 +2,28 @@
 class GarminMcp < Formula
   desc "MCP server for Garmin Connect, on Garmin's official Personal API"
   homepage "https://github.com/tomkp/garmin-mcp"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.2/garmin-mcp_0.3.2_darwin_arm64.tar.gz"
-      sha256 "f9a2ca45fff0a557232cccd429e75facd6150f525dc9c55d025e2ea74d84c6ae"
+      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.3/garmin-mcp_0.3.3_darwin_arm64.tar.gz"
+      sha256 "189d6f0a21d9a71034af0e3c65f4d60bd5e3954a19a5355a5598573b12b88c51"
     end
     on_intel do
-      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.2/garmin-mcp_0.3.2_darwin_amd64.tar.gz"
-      sha256 "1bbec073a29ec2ff28c4516abba3687196bdd3372b7cd69b7e190569535a24dd"
+      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.3/garmin-mcp_0.3.3_darwin_amd64.tar.gz"
+      sha256 "1bb4911ce126686a01cd7154ce2da92fee0701323c1fcdc7cc89f0b0ca2ae294"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.2/garmin-mcp_0.3.2_linux_arm64.tar.gz"
-      sha256 "9782c0ed9ea6e5fefe0698216b26106e8a038585692ea12358a0c2b2fd733317"
+      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.3/garmin-mcp_0.3.3_linux_arm64.tar.gz"
+      sha256 "97ae8808798063705802ef26ffd65199adc25082c8a4703a9f4272421c9942a8"
     end
     on_intel do
-      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.2/garmin-mcp_0.3.2_linux_amd64.tar.gz"
-      sha256 "20c6d2afb2f1434de1682710f151199ee4dbd54e4dcbf8b8899bb11261a9e670"
+      url "https://github.com/tomkp/garmin-mcp/releases/download/v0.3.3/garmin-mcp_0.3.3_linux_amd64.tar.gz"
+      sha256 "129b286cae51d26ae321987ed51557194009be8e873c30fd87ed2cd3ded69811"
     end
   end
 
