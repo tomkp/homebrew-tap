@@ -3,8 +3,7 @@ cask "scanner" do
   version "1.0"
   sha256 "240d49f8adce0b4680f04a658735c2160bddf32c785434c44aec56390e02c869"
 
-  url "https://github.com/tomkp/scanner/releases/download/v#{version}/Scanner-#{version}.zip",
-      verified: "github.com/tomkp/scanner/"
+  url "https://github.com/tomkp/scanner/releases/download/v#{version}/Scanner-#{version}.zip"
   name "Scanner"
   desc "Scans paper into searchable PDFs with any AirScan network scanner"
   homepage "https://tomkp.github.io/scanner/"
