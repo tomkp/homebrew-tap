@@ -2,28 +2,28 @@
 class FreeagentMcp < Formula
   desc "MCP server for FreeAgent, the UK online accounting service"
   homepage "https://github.com/tomkp/freeagent-mcp"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.0/freeagent-mcp_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1c1fa43ceeed6d51988eef03908dbb522cacfec0f2b595184df334a114f49a48"
+      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.1/freeagent-mcp_0.1.1_darwin_arm64.tar.gz"
+      sha256 "4b7275db8e85c88c90f5c433bb6b44fdb2422f29454feff780a9fd2c45d82f75"
     end
     on_intel do
-      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.0/freeagent-mcp_0.1.0_darwin_amd64.tar.gz"
-      sha256 "a772555eb96abd17950b95b7eb4d497fbb48387e9235b5bb23248ec47e435459"
+      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.1/freeagent-mcp_0.1.1_darwin_amd64.tar.gz"
+      sha256 "596804f24175017f0f74d6317fd57a0b77dc6fb1b612b969076128d4759f004f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.0/freeagent-mcp_0.1.0_linux_arm64.tar.gz"
-      sha256 "492c5173db72dd647b28ad6cde58882faee4d7d06f14f630edcbdf5c3c53cb10"
+      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.1/freeagent-mcp_0.1.1_linux_arm64.tar.gz"
+      sha256 "4c460388baec0192e2d5035a6c9b92110f88bf0ed360c00bcafcc67f6c7bf0e9"
     end
     on_intel do
-      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.0/freeagent-mcp_0.1.0_linux_amd64.tar.gz"
-      sha256 "f15459d01931e235984678591c6e9132b5145127e79e338e72603659fb752fba"
+      url "https://github.com/tomkp/freeagent-mcp/releases/download/v0.1.1/freeagent-mcp_0.1.1_linux_amd64.tar.gz"
+      sha256 "131a4da06c38a2aac2cf5247f26db6cfcf94f56a459d095f4e87ac933942e226"
     end
   end
 
